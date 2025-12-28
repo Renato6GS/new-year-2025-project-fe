@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>Año Nuevo 2026 ✨</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div class="background"></div>
+    <div class="stars" id="stars"></div>
+    <div class="celebration-container" id="celebration"></div>
+
+    <main class="container">
+      <h1 class="title">2026</h1>
+      <p class="subtitle">Un nuevo comienzo te espera</p>
+
+      <div class="countdown" id="countdown">
+        <div class="countdown-item">
+          <div class="countdown-number" id="days">00</div>
+          <div class="countdown-label">Días</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-number" id="hours">00</div>
+          <div class="countdown-label">Horas</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-number" id="minutes">00</div>
+          <div class="countdown-label">Minutos</div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-number" id="seconds">00</div>
+          <div class="countdown-label">Segundos</div>
+        </div>
+      </div>
+
+      <form id="form-wish" class="wishes-section">
+        <h2 class="wishes-title">✨ Escribe tu deseo para 2026 ✨</h2>
+
+        <div class="wish-input-container">
+          <textarea
+            class="wish-input"
+            id="wishInput"
+            placeholder="Escribe aquí tu deseo, intención o propósito para el nuevo año..."
+            maxlength="500"
+            name="wish-text"
+            autofocus
+            required
+          ></textarea>
+        </div>
+
+        <button class="wish-button" id="wishButton" type="submit">Enviar mi deseo ✨</button>
+
+        <div class="ai-response" id="aiResponse">
+          <p class="ai-response-text" id="aiResponseText"></p>
+        </div>
+      </form>
+
+      <footer class="footer">
+        <p>Feliz Año Nuevo 😂</p>
+      </footer>
+    </main>
+  </body>
+</html>
